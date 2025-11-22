@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.env
+# Ignore Video Files (Biar ga berat)
+*.mp4
+*.avi
+*.mkv
+# Ignore Model Files (Kalo kegedean, kalo YOLOv8n kecil gpp)
+*.pt
+runs/

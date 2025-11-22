@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Detektor Objek YOLOv8</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 800px;
+            margin: 2rem auto;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        #imageContainer {
+            position: relative;
+            width: fit-content;
+            margin: 1rem auto;
+            border: 2px dashed #ccc;
+            min-height: 200px;
+        }
+
+        #imagePreview {
+            max-width: 100%;
+            height: auto;
+        }
+
+        #detectionCanvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+        }
+
+        #hasilCounts {
+            margin-top: 1.5rem;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Prototipe Deteksi Kendaraan (YOLOv8)</h1>
+    <input type="file" id="imageUploader" accept="image/*">
+    <div id="loading" style="display: none;">Menganalisis gambar...</div>
+
+    <div id="imageContainer">
+        <img id="imagePreview" src="" alt="Upload gambar..." />
+        <canvas id="detectionCanvas"></canvas>
+    </div>
+
+    <div id="hasilCounts"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
